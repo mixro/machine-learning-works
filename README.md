@@ -1,4 +1,4 @@
-# Machine Learning Works Repository
+# Machine Learning Works
 
 ![Python](https://img.shields.io/badge/Python-3.8%252B-blue)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-1.2%252B-orange)
